@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HW1 · Q3 — Initial Example Collection</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 15mm 17mm 16mm 17mm;
+      @bottom-right {
+        content: "HW1 · Q3 — Initial Example Collection   |   " counter(page);
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 8pt;
+        color: #6b7280;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: #1f2937;
+      background: #ffffff;
+      font-size: 9.3pt;
+      line-height: 1.43;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    .toolbar { display: none; }
+    .doc { width: 100%; }
+
+    header.doc-header {
+      border-bottom: 1.5pt solid #111827;
+      padding-bottom: 10pt;
+      margin-bottom: 14pt;
+    }
+
+    h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      color: #111827;
+      letter-spacing: -0.02em;
+      margin-bottom: 4pt;
+    }
+
+    .meta {
+      font-size: 9pt;
+      color: #4b5563;
+    }
+
+    h2 {
+      font-size: 12.2pt;
+      font-weight: 700;
+      color: #111827;
+      margin-top: 13pt;
+      margin-bottom: 5.5pt;
+      padding-bottom: 3pt;
+      border-bottom: 0.75pt solid #d1d5db;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    h3 {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #111827;
+      margin-top: 9pt;
+      margin-bottom: 3.5pt;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    p { margin-bottom: 5.5pt; }
+    ul, ol { margin-left: 16pt; margin-bottom: 6pt; }
+    li { margin-bottom: 3.2pt; }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 8.6pt;
+      background: #f3f4f6;
+      padding: 1pt 3pt;
+      border-radius: 2pt;
+    }
+
+    .rtl {
+      direction: rtl;
+      unicode-bidi: isolate;
+      display: inline;
+    }
+
+    .sample-card {
+      border: 0.75pt solid #d1d5db;
+      border-left: 2.5pt solid #111827;
+      border-radius: 4pt;
+      padding: 8pt 11pt;
+      margin-bottom: 8pt;
+      background: #fafafa;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .sample-card h3 {
+      margin-top: 0;
+      margin-bottom: 4pt;
+    }
+
+    .sample-meta {
+      font-size: 8.4pt;
+      color: #4b5563;
+      margin-bottom: 5pt;
+    }
+
+    @media screen {
+      body {
+        background: #f3f4f6;
+        padding: 24px 16px 48px 16px;
+      }
+      .toolbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 780px;
+        margin: 0 auto 14px auto;
+        padding: 10px 16px;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+        font-size: 13px;
+        color: #111827;
+      }
+      .toolbar button {
+        background: #111827;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        padding: 7px 14px;
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      .doc {
+        max-width: 780px;
+        margin: 0 auto;
+        background: #ffffff;
+        border: 1px solid #e5e7eb;
+        border-radius: 4px;
+        padding: 40px 48px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span><strong>HW1 · Q3</strong> &middot; Initial Example Collection (CoverOS)</span>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+
+  <main class="doc">
+    <header class="doc-header">
+      <h1>HW1 · Q3: Initial Example Collection</h1>
+      <div class="meta">Team: Sergey, Yuval, Or &nbsp;|&nbsp; Product: CoverOS &nbsp;|&nbsp; November 2026</div>
+    </header>
+
+    <h2>1. Collection Summary</h2>
+    <p>We collected <strong>21 unique public PDF documents</strong> totaling <strong>571 pages</strong> across Israel&rsquo;s private health insurance and Kupat Holim supplemental (<span class="rtl">שב"ן</span>) layers (after filtering out 1 duplicate Migdal URL and 1 mislabeled cancellation form from 23 initial downloads):</p>
+    <ul>
+      <li><strong>Commercial personal health policies and Mashlim Shaban riders (14 PDFs):</strong> Harel (4), Phoenix (3), Migdal (3), Clal (2), Menora (1), and Ayalon (1), spanning general terms (<span class="rtl">תנאים כלליים</span>), full surgery/Mashlim Shaban wording, riders, and disclosure summaries (<span class="rtl">גילוי נאות</span>).</li>
+      <li><strong>Workplace collective health booklets (2 PDFs):</strong> Harel collective health policy for Rafael employees (102 pages) and Menora collective health policy for Israel Medical Association members (93 pages).</li>
+      <li><strong>Kupat Holim Shaban regulations (4 PDFs):</strong> Maccabi Sheli (46 pages), Maccabi Zahav (40 pages), Clalit Mushlam Zahav (40 pages), and Meuhedet Si (67 pages, August 2026 edition).</li>
+      <li><strong>Regulatory baseline (1 PDF):</strong> Capital Market Authority uniform basic health policy directive (29 pages, <code>gov.il</code>).</li>
+    </ul>
+
+    <h2>2. What One Sample Looks Like</h2>
+    <p>Each collected sample is an official Hebrew PDF document ranging from 1 to 102 pages (24 KB to 2.5 MB). A typical commercial policy or rider booklet contains: (1) a cover or footer identifying the insurer, plan code, and edition date; (2) legal definitions (such as private hospital, specialist, network arrangement, and waiting period); (3) coverage clauses listing caps, annual visit limits, CPI linkage dates, and <span class="rtl">שב"ן</span>-first prerequisites; (4) exclusions and pre-approval rules; and (5) in disclosure sheets, structured summary tables with monthly age-band premiums.</p>
+
+    <h2>3. How and Where We Collected Them</h2>
+    <p>All 21 documents were gathered through targeted searches for official Hebrew PDFs and downloaded directly from public insurer domains (<code>harel-group.co.il</code>, <code>fnx.co.il</code>, <code>migdal.co.il</code>, <code>clalbit.co.il</code>, <code>menoramivt.co.il</code>, <code>ayalon-ins.co.il</code>), Kupat Holim portals (<code>maccabi4u.co.il</code>, <code>clalit.co.il</code>, <code>meuhedet.co.il</code>), and the Capital Market Authority (<code>gov.il</code>). Because these are standard public policy wordings and regulations, none contain personal or medical user data.</p>
+
+    <h2>4. Collection Challenges Encountered</h2>
+    <p>Collecting even this initial batch surfaced four real challenges that directly validate our <code>Data availability = 2</code> score from Q1:</p>
+    <ol>
+      <li><strong>Personal documents are not publicly available:</strong> Public websites provide general policy wording, disclosures, Shaban rules, and a few public collective booklets, but not personal policy schedules (<span class="rtl">דף פרטי ביטוח</span>), personal medical exclusions (<span class="rtl">החרגות</span>), or medical receipts. Those contain sensitive personal health data under Israel&rsquo;s Amendment 13 and will need to be gathered later from consented pilot families (with redaction) or represented synthetically during prototyping.</li>
+      <li><strong>Edition sprawl and search noise:</strong> Public insurer archives host editions spanning 12 years (from June 2014 through August 2026), alongside older pre-reform policies and mislabeled links (we had to discard a cancellation form and a duplicate file). Mapping a family&rsquo;s active policy schedule to the exact governing wording PDF is error-prone without plan-code matching.</li>
+      <li><strong>Hebrew PDF extraction issues:</strong> Testing standard text extraction (<code>PDFKit</code>) on all 21 files exposed real parsing problems: the 102-page Harel Rafael collective booklet returned blank text on page 1 (image-based pages requiring OCR), Harel&rsquo;s 2014 Basic Platinum PDF had broken final-letter encoding (<span class="rtl">תנאימ כלליימ</span> instead of final mem), Migdal&rsquo;s June 2024 wording scrambled right-to-left word order in raw text, and Maccabi Sheli&rsquo;s merged waiting-period table detached benefit names from their shared <code>6 months</code> cell.</li>
+      <li><strong>Summary vs. full-wording hierarchy:</strong> Disclosure sheets (<span class="rtl">גילוי נאות</span>) are clean and short (2 to 3 pages), but state that full policy terms prevail in any conflict. Collecting disclosures alone is therefore not enough to answer real coverage questions safely.</li>
+    </ol>
+
+    <h2>5. Three Illustrative Non-Sensitive Excerpts</h2>
+    <p style="font-size: 8.6pt; color: #4b5563;">Showing 3 representative samples across commercial wording, insurer disclosure, and Kupat Holim Shaban regulations rather than the full 21-file collection.</p>
+
+    <div class="sample-card">
+      <h3>Sample 1: Commercial Policy Wording (Migdal Uniform Surgery Mashlim Shaban, June 2024, 8 pages)</h3>
+      <div class="sample-meta">File: <code>12_migdal_mashlim_shaban_azure.pdf</code> &middot; Plan 541210908 &middot; <code>migdal.co.il</code></div>
+      <ul>
+        <li><strong>&sect;2.3 (Shaban-first duty):</strong> The insured must exhaust all rights under their Kupat Holim Shaban plan and provide Migdal with every HMO decision, commitment, or payment record.</li>
+        <li><strong>&sect;3.1.1 (Specialist consultations):</strong> Three specialist consultations per policy year tied to surgery or a surgery-replacing treatment; out-of-network visits are reimbursed up to <strong>&#8362;1,500 per consultation</strong> (linked to CPI 13,684 published 15.08.2023), even if surgery is not performed.</li>
+        <li><strong>&sect;10 (Waiting periods):</strong> <strong>90 days</strong> for surgeries, surgery-replacing treatments, and consultations (waived for accidents); <strong>12 months</strong> for pregnancy or childbirth.</li>
+      </ul>
+    </div>
+
+    <div class="sample-card">
+      <h3>Sample 2: Insurer Disclosure Sheet (Phoenix Plan 6786 Mashlim Shaban, March 2024, 3 pages)</h3>
+      <div class="sample-meta">File: <code>07_phoenix_mashlim_shaban_6786.pdf</code> &middot; Doc 300304279 &middot; <code>fnx.co.il</code></div>
+      <ul>
+        <li><strong>Structure:</strong> Uniform Mashlim Shaban surgery plan with a <strong>&#8362;5,000 deductible</strong>, renewable every 2 years. Monthly age-band premiums range from &#8362;14.45&ndash;&#8362;15.04 (ages 0&ndash;20) to &#8362;43.46&ndash;&#8362;56.48 (ages 31&ndash;40). Out-of-network consultation cap is <strong>&#8362;800</strong> (in-network uncapped, 3/year).</li>
+        <li><strong>Governing-text clause (p. 2 footer):</strong> <em>&ldquo;The information in this disclosure is accurate as of the document version date. Where any contradiction exists between this disclosure (<span class="rtl">גילוי נאות</span>) and the full plan terms, the plan terms shall prevail.&rdquo;</em></li>
+      </ul>
+    </div>
+
+    <div class="sample-card">
+      <h3>Sample 3: Kupat Holim Shaban Regulation (Maccabi Sheli Regulations, August 2026 edition, 46 pages)</h3>
+      <div class="sample-meta">File: <code>19_maccabi_sheli_takanon.pdf</code> &middot; Jan 2026 tariffs &middot; <code>maccabi4u.co.il</code></div>
+      <ul>
+        <li><strong>Waiting-period table (p. 3):</strong> Lists waiting periods (<span class="rtl">תקופות המתנה</span>) by section number: workshops (&sect;15) and complementary medicine (&sect;17) require <strong>0&ndash;3 months</strong>; pregnancy &amp; childbirth package (&sect;11), home lactation consultant (&sect;16), specialist consultations (&sect;24), child-development therapies (&sect;28), and contracted private hospital surgeries (&sect;34) require <strong>6 months</strong>; non-medical fertility preservation (&sect;14) requires <strong>12 months</strong>.</li>
+        <li><strong>Why this sample matters:</strong> Comparing Sample 3 against Samples 1&ndash;2 illustrates how waiting periods diverge across layers (6 months for pregnancy in Maccabi Sheli vs. 12 months in commercial Mashlim Shaban policies), and why standard PDF extraction breaks on merged Hebrew table cells.</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
