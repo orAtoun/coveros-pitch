@@ -150,16 +150,12 @@
     .q-dep  { background: #fef2f2; color: #b91c1c; }
 
     .score-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 9pt;
-      break-inside: avoid;
-      page-break-inside: avoid;
+      display: block;
     }
 
     .matrix-box {
       margin: 8pt 0 10pt 0;
-      padding: 10pt;
+      padding: 8pt;
       border: 0.75pt solid #d1d5db;
       border-radius: 6pt;
       background: #ffffff;
@@ -179,8 +175,7 @@
     }
 
     .page-break {
-      break-before: page;
-      page-break-before: always;
+      margin-top: 10pt;
     }
 
     @media screen {
@@ -251,7 +246,7 @@
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Value Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Clear first user (parents with <span class="rtl">שב"ן</span> + private policy) and plausible employer buyer. Not a 5: MVP is free, agents give overlap reviews away, and WTP is unproven.</td></tr>
@@ -264,7 +259,7 @@
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Feasibility Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Ready-made LLMs for Hebrew wording plus code for math and caps works well. Long PDFs, receipt OCR, and exclusion precedence need careful evaluation.</td></tr>
@@ -280,7 +275,7 @@
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Value Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Real B2B workflow bottleneck with a clear buyer, but ~10&ndash;15 buy-side mandates/yr per team caps standalone venture scale.</td></tr>
@@ -293,7 +288,7 @@
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Feasibility Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Already tested in an earlier prototype (&ldquo;model judges; code applies thresholds and decides&rdquo;) on 48 cases at ~&#8362;0.02/company with verbatim quotes.</td></tr>
@@ -309,7 +304,7 @@
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Value Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Broad consumer demand on paper, but a &ldquo;manage all my money&rdquo; scope lacks a first entry point and hits regulated pension advising immediately.</td></tr>
@@ -322,7 +317,7 @@
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 24%;">Feasibility Criterion</th><th style="width: 9%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
           <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Must unify bank APIs, credit card feeds, Pension Clearinghouse (<span class="rtl">המסלקה הפנסיונית</span>), subscription detection, and pension comparison models.</td></tr>
