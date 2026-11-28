@@ -16,11 +16,7 @@
       }
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -32,13 +28,8 @@
       print-color-adjust: exact;
     }
 
-    .toolbar {
-      display: none;
-    }
-
-    .doc {
-      width: 100%;
-    }
+    .toolbar { display: none; }
+    .doc { width: 100%; }
 
     header.doc-header {
       border-bottom: 1.5pt solid #111827;
@@ -66,13 +57,8 @@
       line-height: 1.44;
     }
 
-    .preamble p {
-      margin-bottom: 3pt;
-    }
-
-    .preamble p:last-child {
-      margin-bottom: 0;
-    }
+    .preamble p { margin-bottom: 4pt; }
+    .preamble p:last-child { margin-bottom: 0; }
 
     h2 {
       font-size: 13pt;
@@ -96,22 +82,10 @@
       page-break-after: avoid;
     }
 
-    p {
-      margin-bottom: 5.5pt;
-    }
-
-    ul, ol {
-      margin-left: 16pt;
-      margin-bottom: 6.5pt;
-    }
-
-    li {
-      margin-bottom: 3.2pt;
-    }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
+    p { margin-bottom: 5.5pt; }
+    ul, ol { margin-left: 16pt; margin-bottom: 6.5pt; }
+    li { margin-bottom: 3.2pt; }
+    li:last-child { margin-bottom: 0; }
 
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -145,14 +119,8 @@
       padding: 4pt 5.5pt;
     }
 
-    thead {
-      display: table-header-group;
-    }
-
-    tr {
-      break-inside: avoid;
-      page-break-inside: avoid;
-    }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; page-break-inside: avoid; }
 
     thead th {
       text-align: left;
@@ -175,27 +143,9 @@
       color: #111827;
     }
 
-    /* Color-coded options comparison cells (Pass-1 Design Doc format) */
-    .cell-good {
-      background: #ecfdf5;
-      color: #065f46;
-    }
-    .cell-mid {
-      background: #fffbeb;
-      color: #92400e;
-    }
-    .cell-weak {
-      background: #fef2f2;
-      color: #991b1b;
-    }
-
-    .footnote {
-      font-size: 8.5pt;
-      color: #4b5563;
-      margin-top: 12pt;
-      padding-top: 8pt;
-      border-top: 0.5pt solid #d1d5db;
-    }
+    .cell-good { background: #ecfdf5; color: #065f46; }
+    .cell-mid  { background: #fffbeb; color: #92400e; }
+    .cell-weak { background: #fef2f2; color: #991b1b; }
 
     .appendix-break {
       break-before: page;
@@ -208,9 +158,7 @@
       display: inline;
     }
 
-    .nowrap {
-      white-space: nowrap;
-    }
+    .nowrap { white-space: nowrap; }
 
     @media screen {
       body {
@@ -240,9 +188,7 @@
         font-weight: 600;
         cursor: pointer;
       }
-      .toolbar button:hover {
-        background: #374151;
-      }
+      .toolbar button:hover { background: #374151; }
       .doc {
         max-width: 780px;
         margin: 0 auto;
@@ -269,6 +215,7 @@
       <div class="preamble">
         <p><strong>Evidence status:</strong> Market figures come from public Israeli reports; all product targets, interview triggers, and evaluation cases are pre-validation proposals, not measured results.</p>
         <p><strong>Product boundaries:</strong> Informational and administrative assistance only. CoverOS never provides medical advice, licensed insurance brokerage or advising under Capital Market Authority rules, or policy cancellation recommendations.</p>
+        <p><strong>Idea selection (from Q1):</strong> We chose CoverOS, Q1&rsquo;s top-ranked idea (Value 3.75, Feasibility 2.75), but not only because of its rank. The M&amp;A screener is easier and partly tested, yet it saves only about &#8362;40k a year per bank team and data terminals can copy it natively. The personal finance and pension assistant requires a CMA pension-advisor license before it can do its main job. CoverOS&rsquo;s main unknowns, whether families can find their policy wording PDFs and will share medical files with an independent workspace, can be tested in 6 to 8 interviews before we invest in full engineering.</p>
       </div>
     </header>
 
@@ -287,17 +234,17 @@
       <li><strong>Human insurance agents:</strong> Many agents offer a free duplicate-coverage review (<span class="rtl">בדיקת כפל ביטוחים</span>) using Har HaBituach, but it is typically a one-off sales hook tied to commissions rather than an ongoing workspace for everyday medical bills and clause checks.</li>
       <li><strong>Rights-recovery firms (<span class="rtl">חברות מיצוי זכויות</span>):</strong> Useful for disputed or high-value claims, but they charge a percentage of the payout and rarely help with routine outpatient questions or pre-procedure planning.</li>
     </ul>
-    <p>Our defensible advantage is a persistent, independent household record that combines the user&rsquo;s actual policy schedules, full policy wording, personal exclusions, and claim history with clause-level <span class="rtl">שב"ן</span>-first reasoning and zero commission conflict.</p>
+    <p>Our advantage is a persistent, independent household record that combines the user&rsquo;s actual policy schedules, full policy wording, personal exclusions, and claim history with clause-level <span class="rtl">שב"ן</span>-first reasoning and zero commission conflict.</p>
 
     <h3>Objective and business hypothesis</h3>
-    <p>Give Israeli households one independent operating system to understand their coverage, avoid missed reimbursements, and prepare claims accurately, starting with private health insurance. The MVP is free to consumers so we can validate utility and trust first. Post-MVP, our single monetization hypothesis is a consumer subscription (or an employer-sponsored family benefit). We deliberately reject a contingency fee on recovered claims because it creates an incentive to push marginal claims and pulls the product toward regulated claims representation.</p>
+    <p>Give Israeli households one independent workspace to understand their coverage, avoid missed reimbursements, and prepare claims accurately, starting with private health insurance. The MVP is free to consumers so we can validate utility and trust first. After the MVP we will test one revenue model: a paid family subscription, which employers could also offer as an employee benefit. We deliberately reject a contingency fee on recovered claims because it creates an incentive to push marginal claims and pulls the product toward regulated claims representation.</p>
 
     <h2>2. Target users and worked household example</h2>
     <p><strong>Primary user (P0 focus):</strong> Middle-to-upper-income Israeli parents (ages 30 to 50) with children under 12 who carry both <span class="rtl">שב"ן</span> and at least one commercial health policy (personal or workplace group). This cohort faces frequent outpatient expenses (specialists, diagnostics, pregnancy checkups, child-development therapies) where public wait times push families into private care. An adjacent expansion cohort is ages 45 to 64 (the peak age band for private personal insurance ownership at 57%, CBS), who often manage care for both children and aging parents. Hebrew is the initial product language.</p>
     <p><strong>Household account model:</strong> P0 serves one adult managing coverage for themselves and minor dependents. Adding a spouse or aging parent involves handling another adult&rsquo;s medical data, which under Israel&rsquo;s Protection of Privacy Law (Amendment 13) and the Patient&rsquo;s Rights Law requires that person&rsquo;s own revocable consent. We therefore build the data model around <code>Household -&gt; Insured Persons</code> from day one and ship multi-adult consent and shared access in P1 without a schema migration.</p>
 
     <h3>Worked household example (to validate in discovery)</h3>
-    <p>Rather than inventing generic usage brackets, we anchor our assumptions on one concrete target household: <strong>Noa (38) and Amit (40)</strong>, living in central Israel with <strong>three children (ages 2, 5, and 8)</strong>. They hold Maccabi Sheli (<span class="rtl">שב"ן</span>), a personal private health policy for all five family members, and Amit&rsquo;s workplace group policy (which also covers dependents).</p>
+    <p>Our working example is one target household: <strong>Noa (38) and Amit (40)</strong>, living in central Israel with <strong>three children (ages 2, 5, and 8)</strong>. They hold Maccabi Sheli (<span class="rtl">שב"ן</span>), a personal private health policy for all five family members, and Amit&rsquo;s workplace group policy (which also covers dependents).</p>
     <p>Illustrative monthly health insurance spend for this family (based on published 2025/2026 Maccabi Sheli tariffs and typical private market rates, to be verified in interviews):</p>
     <ul>
       <li><strong>Maccabi Sheli (<span class="rtl">שב"ן</span>):</strong> &#8362;126 per parent (&#8362;252) plus &#8362;38 per child (&#8362;114 for 3 children) = <strong>&#8362;366/month</strong>.</li>
@@ -307,9 +254,9 @@
     </ul>
     <p>Over a plausible 12-month period, we expect four recurring moments where CoverOS adds value:</p>
     <ol>
-      <li><strong>Pediatric developmental therapy:</strong> Their 5-year-old starts private occupational therapy while waiting months for a public clinic slot. They need to check annual visit caps across <span class="rtl">שב"ן</span> and both commercial policies, confirm whether a referral is required, and submit recurring receipts. <em>(Interview check: tell me about the last time you paid for private pediatric therapy &mdash; did you claim all of it?)</em></li>
+      <li><strong>Pediatric developmental therapy:</strong> Their 5-year-old starts private occupational therapy while waiting months for a public clinic slot. They need to check annual visit caps across <span class="rtl">שב"ן</span> and both commercial policies, confirm whether a referral is required, and submit recurring receipts. <em>(Interview check: tell me about the last time you paid for private pediatric therapy. Did you claim all of it?)</em></li>
       <li><strong>Private specialist and imaging:</strong> Noa books a private specialist consultation and an MRI. She needs to know whether her private policy pays from the first shekel or only after exhausting <span class="rtl">שב"ן</span>, and whether her personal endorsement excludes a prior condition. <em>(Interview check: walk through the last time you were unsure if a visit or scan was covered.)</em></li>
-      <li><strong>Planned procedure or pregnancy:</strong> Their 8-year-old needs an ENT procedure (or a family plans a pregnancy). Because roughly 90% of tests, consultations, pre-approvals, and follow-up treatments follow a well-known sequence, they need an editable calendar and clear guidance on which policy should cover each step before booking. <em>(Interview check: what surprised you financially during your last procedure or pregnancy?)</em></li>
+      <li><strong>Planned procedure or pregnancy:</strong> Their 8-year-old needs an ENT procedure (or a family plans a pregnancy). Most tests, consultations, pre-approvals, and follow-up treatments follow a predictable sequence (to confirm with our broker reviewer), so they need an editable calendar and clear guidance on which policy should cover each step before booking. <em>(Interview check: what surprised you financially during your last procedure or pregnancy?)</em></li>
       <li><strong>Claim follow-up:</strong> One insurer approves a partial reimbursement, while another asks for a missing referral. They need to track what was requested, what was approved, and whether the money actually reached their bank account. <em>(Interview check: have you ever dropped a claim mid-process or assumed an approved claim was paid?)</em></li>
     </ol>
 
@@ -318,11 +265,11 @@
       <li><strong>Coverage certainty (P0):</strong> As a parent planning a private visit, scan, or procedure, I want to ask questions in plain Hebrew and get an answer citing the exact policy clause, exclusion, and <span class="rtl">שב"ן</span> requirement so that I know what is covered before I pay.</li>
       <li><strong>Claim preparation (P0):</strong> As a policyholder with a medical receipt and referral, I want help matching the right policy, checking missing documents, and preparing a claim packet for my approval so that I do not leave eligible reimbursements unclaimed.</li>
       <li><strong>Ongoing tracking and audit (P1):</strong> As a household insurance manager, I want to see what was approved versus paid, how much of each annual cap remains, and where family policies overlap or renew so that I avoid silent waste and expiring benefits.</li>
-      <li><strong>Life-event planning and policy optimization (P1):</strong> As a parent preparing for a pregnancy or planned surgery, I want an editable calendar of the expected tests, approvals, and treatments, mapped to which policy should cover each item so that we optimize our benefits across <span class="rtl">שב"ן</span>, private, and workplace coverage.</li>
+      <li><strong>Life-event planning (P1):</strong> As a parent preparing for a pregnancy or planned surgery, I want an editable calendar of the expected tests, approvals, and treatments so that we know which policy pays for each step before we book it.</li>
     </ol>
 
-    <h3>Why AI is needed (and where deterministic software stays in charge)</h3>
-    <p>Insurance source material is unstructured and messy: multi-page Hebrew policy wording PDFs (<span class="rtl">תנאי הפוליסה</span>), personal policy schedules (<span class="rtl">דף פרטי ביטוח</span>), underwriting endorsements and personal medical exclusions (<span class="rtl">החרגות</span>), photographed receipts, doctor referrals, and free-text insurer replies. AI is well suited to parsing these unstructured documents, grounding plain-Hebrew Q&amp;A in specific passages, and identifying missing information. Deterministic software remains strictly in charge of waiting-period date math, reimbursement and cap calculations, access control, duplicate checks, and claim status transitions.</p>
+    <h3>Why AI is needed (and where code stays in charge)</h3>
+    <p>Insurance source material is unstructured and messy: multi-page Hebrew policy wording PDFs (<span class="rtl">תנאי הפוליסה</span>), personal policy schedules (<span class="rtl">דף פרטי ביטוח</span>), underwriting endorsements and personal medical exclusions (<span class="rtl">החרגות</span>), photographed receipts, doctor referrals, and free-text insurer replies. AI is well suited to parsing these documents, grounding plain-Hebrew Q&amp;A in specific passages, and flagging missing information. Standard code handles waiting-period date math, reimbursement and cap calculations, access control, duplicate checks, and claim status transitions.</p>
 
     <h2>3. Product scope, behavior, and roadmap</h2>
     <p>All capabilities sit on one household policy library (<code>Household -&gt; Insured Persons -&gt; Policies</code>) so users upload their documents once and build persistent context over time.</p>
@@ -330,23 +277,23 @@
     <h3>P0: First release (MVP)</h3>
     <ol>
       <li><strong>Shared policy library:</strong> Users upload Hebrew policy bundles (personal policy schedule, full policy wording PDF, endorsements, and personal medical exclusions) alongside medical receipts and supporting documents (doctor referrals, visit summaries). The system extracts the insured person, insurer, effective dates, waiting periods, exclusions, and core coverage, retains original files, distinguishes active from historical or unverified facts, and flags missing bundle parts (for example, a schedule uploaded without full policy wording). Users can review and correct extracted facts.</li>
-      <li><strong>Cited Hebrew Coverage Q&amp;A:</strong> Answers natural-language Hebrew questions about coverage, limits, waiting periods, and exclusions. Every answer cites the exact document, section or page, and policy version date, surfaces personal exclusions that override general coverage, and flags clauses requiring <span class="rtl">שב"ן</span> exhaustion first. When policy wording or relevant facts are missing or contradictory, the system asks a targeted clarifying question or abstains explicitly.</li>
-      <li><strong>Claim-packet preparation and simulated submission:</strong> Reads receipts and supporting documents, matches the active policy, checks eligibility rules, and estimates reimbursement using deterministic rules (explicitly flagging unknown prior claims made outside the app this year or <span class="rtl">שב"ן</span> prerequisites). Identifies missing documents, assembles a complete claim packet, and submits to a simulated insurer only after explicit per-claim user review and confirmation. Logs every action and insurer reply, and keeps insurer approval separate from user-confirmed payment.</li>
+      <li><strong>Cited Hebrew Coverage Q&amp;A:</strong> Answers natural-language Hebrew questions about coverage, limits, waiting periods, and exclusions. Every answer cites the exact document, section or page, and policy version date, surfaces personal exclusions that override general coverage, and flags clauses requiring <span class="rtl">שב"ן</span> exhaustion first. When policy wording or relevant facts are missing or contradictory, the system asks a targeted clarifying question or abstains.</li>
+      <li><strong>Claim-packet preparation and simulated submission:</strong> Reads receipts and supporting documents, matches the active policy, checks eligibility rules, and estimates reimbursement in code (noting any unknown prior claims made outside the app this year or <span class="rtl">שב"ן</span> prerequisites). Identifies missing documents, assembles a complete claim packet, and submits to a simulated insurer only after per-claim user review and confirmation. Logs every action and insurer reply, and keeps insurer approval separate from user-confirmed payment.</li>
     </ol>
 
     <h3>Illustrative customer journey</h3>
-    <p>Noa uploads her family&rsquo;s policy schedule, personal exclusions, and full policy wording PDF, then asks in Hebrew whether a private pediatric specialist visit is covered. CoverOS answers with the cited clause, policy version date, and a note on the <span class="rtl">שב"ן</span> prerequisite. After the visit, she uploads the receipt and referral. The system checks waiting periods and limits, shows a deterministic reimbursement estimate with a note if earlier claims this year are unrecorded, and flags any missing document. After Noa reviews the packet and clicks Approve, it submits once to the simulated insurer and tracks replies through resolution. The insurer determines actual eligibility and payment.</p>
+    <p>Noa uploads her family&rsquo;s policy schedule, personal exclusions, and full policy wording PDF, then asks in Hebrew whether a private pediatric specialist visit is covered. CoverOS answers with the cited clause, policy version date, and a note on the <span class="rtl">שב"ן</span> prerequisite. After the visit, she uploads the receipt and referral. The system checks waiting periods and limits, shows a calculated reimbursement estimate with a note if earlier claims this year are unrecorded, and flags any missing document. After Noa reviews the packet and clicks Approve, it submits once to the simulated insurer and tracks replies through resolution. The insurer determines actual eligibility and payment.</p>
 
     <h3>P1: Next (only after P0 passes quality and safety gates)</h3>
     <ul>
-      <li><strong>Multi-adult household sharing:</strong> Connected accounts for a spouse or aging parent with explicit, revocable per-person consent.</li>
+      <li><strong>Multi-adult household sharing:</strong> Connected accounts for a spouse or aging parent with revocable per-person consent.</li>
       <li><strong>Usage, payment, and history tracking:</strong> Annual cap and visit counters per insured person (with optional manual entry for earlier external claims, clearly marked as user-reported), user-verified payment confirmation (distinguishing insurer approval from actual receipt of funds), full reimbursement history, and reminders before unused annual benefits expire.</li>
-      <li><strong>Double-spend audit and renewal alerts:</strong> Cross-policy comparison against a domain-reviewed checklist to surface overlapping riders, renewal dates, and unaddressed categories, explaining factual evidence and options without recommending cancellation.</li>
-      <li><strong>Life-event planning and coverage optimization:</strong> Major events such as pregnancy or a planned surgery follow a largely predictable sequence (~90% known tests, consultations, pre-approvals, and follow-up treatments). Given a target date, CoverOS generates an editable calendar where the user can assign exact appointment dates and get timely reminders for referrals, pre-approvals, and claim deadlines, while routing each item to the best-positioned policy across <span class="rtl">שב"ן</span>, personal private insurance, and workplace group coverage, with clause citations and no medical advice.</li>
+      <li><strong>Double-spend audit and renewal alerts:</strong> Cross-policy comparison against a domain-reviewed checklist to surface overlapping riders, renewal dates, and unaddressed categories, showing factual evidence and options without recommending cancellation.</li>
+      <li><strong>Life-event planning:</strong> Most tests, consultations, pre-approvals, and follow-up treatments in a pregnancy or planned surgery follow a predictable sequence (to confirm with our broker reviewer). Given a target date, CoverOS generates an editable calendar where the user can assign appointment dates and get timely reminders for referrals, pre-approvals, and claim deadlines, while mapping each step across <span class="rtl">שב"ן</span>, personal private insurance, and workplace group coverage with clause citations and no medical advice.</li>
     </ul>
 
     <h3>Future expansion (P2 vision)</h3>
-    <p>Private health insurance is our starting point because it combines the highest policy complexity with acute financial stakes. Once the health workflow proves accuracy and repeat engagement, the same household library, document Q&amp;A, and claim-packet engine can expand across all family insurance lines: travel insurance first (frequent trips, credit-card overlap, receipt-based claims), followed by home insurance (annual renewals and mortgage double-building checks) and auto insurance (renewals, coverage Q&amp;A, and no-claims history). The longer-term vision is one independent household operating system for every policy a family owns, while keeping P0 strictly focused on health.</p>
+    <p>Health insurance is our starting point because policy terms are dense and single out-of-pocket bills can run into thousands of shekels. Once the health workflow proves accuracy and repeat engagement, the same household library, document Q&amp;A, and claim-packet engine can expand across other family insurance lines: travel insurance first (frequent trips, credit-card overlap, receipt-based claims), followed by home insurance (annual renewals and mortgage double-building checks) and auto insurance (renewals, coverage Q&amp;A, and no-claims history). P0 stays limited to health.</p>
 
     <h3>Out of scope for the POC and MVP</h3>
     <p>Non-health insurance lines in P0 and P1, direct submission to Kupat Holim (<span class="rtl">שב"ן</span>) portals (we flag <span class="rtl">שב"ן</span> clauses in private policies only), live insurer portal integrations, automatic policy purchase or cancellation, commercial referrals, automated claim disputes, and standing autonomous claim submission without per-claim approval.</p>
@@ -378,7 +325,7 @@
         </tr>
         <tr>
           <td>Household profile and prior usage</td>
-          <td>Voluntarily provided by the account holder (and explicitly consenting adults in P1). Minimize stored fields; confirm which insured person and service date apply; label any user-reported external claims explicitly.</td>
+          <td>Voluntarily provided by the account holder (and consenting adults in P1). Minimize stored fields; confirm which insured person and service date apply; label any user-reported external claims clearly.</td>
         </tr>
         <tr>
           <td>Coverage reference checklist (P1)</td>
@@ -389,7 +336,7 @@
     <p><strong>Privacy and regulatory compliance:</strong> All personal and medical data is treated as specially sensitive data (<span class="rtl">מידע בעל רגישות מיוחדת</span>). Course POC work uses only synthetic or consented, de-identified files. Before any commercial launch, access controls must be enforced prior to retrieval or prompting, users must be able to correct or delete records and revoke consent, and Israeli legal counsel must verify compliance with Israel&rsquo;s Protection of Privacy Law (Amendment 13, including retention and cross-border LLM API processing of medical data) and Capital Market Authority rules separating informational tools from licensed insurance advising.</p>
 
     <h2>5. Hypothesis and success metrics</h2>
-    <p><strong>Solution hypothesis (course format):</strong> <strong>Using a household&rsquo;s uploaded policy schedules, full policy wording PDFs, personal medical exclusions, and receipts, we can reduce pre-event coverage lookup and claim-preparation time by at least 50% (against a manual baseline) and uncover at least one eligible unclaimed reimbursement or avoidable coverage error for at least 4 of 6 target households.</strong></p>
+    <p><strong>Solution hypothesis:</strong> Using a household&rsquo;s uploaded policy schedules, full policy wording PDFs, personal medical exclusions, and receipts, we can uncover at least one eligible unclaimed reimbursement or avoidable coverage mistake for at least two-thirds of interviewed target households, and cut pre-event coverage lookup and claim-preparation time by at least 50% against a manual baseline.</p>
     <p><strong>Problem validation check:</strong> Walking through the past 12 months of medical receipts and policies with 6 to 8 families in our target segment must confirm real missed reimbursements or pre-event uncertainty. If interviewees report that submitting routine receipts in carrier apps already takes under 3 minutes, saving 90 seconds is not a sufficient product; P0 will pivot to pre-event coverage certainty and missed-claim discovery (see Section 6).</p>
 
     <h3>Prototype evaluation targets (on a domain-reviewed held-out set of 40 Q&amp;A items and 25 claim packets)</h3>
@@ -429,18 +376,18 @@
     <h2>6. Risks, design principles, validation, and solution options</h2>
 
     <h3>Design principles for trust and control</h3>
-    <p>Because AI outputs are probabilistic and can sound equally confident when right or wrong, trust must be designed explicitly into the product:</p>
+    <p>The model can sound just as sure when it is wrong, so the product has to show its work:</p>
     <ul>
-      <li><strong>Prevent over-trust:</strong> Every coverage answer cites the exact policy, section or page, and version date, highlights personal exclusions ahead of general coverage, abstains explicitly when full wording is missing, and reminds the user that the insurer determines final payout.</li>
-      <li><strong>Prevent under-trust:</strong> Deterministic code performs all waiting-period, deductible, and cap calculations transparently, displaying the inputs used and clearly noting any unrecorded external prior claims.</li>
-      <li><strong>Human-in-the-loop control:</strong> Users review and can edit extracted policy facts; no claim packet is submitted without explicit per-claim approval; and regulated advice (medical advice or policy cancellation) is declined cleanly.</li>
+      <li><strong>Prevent over-trust:</strong> Every coverage answer cites the exact policy, section or page, and version date, highlights personal exclusions ahead of general coverage, abstains when full wording is missing, and reminds the user that the insurer determines final payout.</li>
+      <li><strong>Prevent under-trust:</strong> Code runs all waiting-period, deductible, and cap calculations transparently, displaying the inputs used and noting any unrecorded external prior claims.</li>
+      <li><strong>Human-in-the-loop control:</strong> Users review and can edit extracted policy facts; no claim packet is submitted without per-claim approval; and regulated advice (medical advice or policy cancellation) is declined cleanly.</li>
       <li><strong>Transparent AI boundary:</strong> CoverOS is clearly labeled as an AI-assisted informational workspace, never a licensed broker or clinician.</li>
     </ul>
 
     <h3>Top 3 risks and mitigations</h3>
     <ol>
-      <li><strong>Wrong coverage answer or reimbursement math (false assurance):</strong> Ground every answer in the active policy edition, personal schedule, and personal exclusions, with explicit citations, <span class="rtl">שב"ן</span> prerequisites, and unknown-prior-usage warnings. Run all waiting-period, deductible, and cap math in deterministic code; abstain or escalate on ambiguous or high-risk cases.</li>
-      <li><strong>Medical data exposure, unauthorized actions, or regulatory boundary crossing:</strong> Enforce account and insured-person access controls before any document reaches the model. Require explicit per-claim confirmation in P0 and revocable adult consent in P1; block out-of-scope advice, duplicates, and unverified recipients; use synthetic data for the POC; and validate Amendment 13 and Capital Market Authority boundaries with legal counsel before any commercial launch.</li>
+      <li><strong>Wrong coverage answer or reimbursement math (false assurance):</strong> Ground every answer in the active policy edition, personal schedule, and personal exclusions, with citations, <span class="rtl">שב"ן</span> prerequisites, and unknown-prior-usage warnings. Run all waiting-period, deductible, and cap math in code; abstain or escalate on ambiguous or high-risk cases.</li>
+      <li><strong>Medical data exposure, unauthorized actions, or regulatory boundary crossing:</strong> Enforce account and insured-person access controls before any document reaches the model. Require per-claim confirmation in P0 and revocable adult consent in P1; block out-of-scope advice, duplicates, and unverified recipients; use synthetic data for the POC; and validate Amendment 13 and Capital Market Authority boundaries with legal counsel before any commercial launch.</li>
       <li><strong>Incomplete source documents and weak adoption:</strong> Detect missing full policy wording, missing exclusions, edition mismatches, and poor Hebrew OCR, prompting the user rather than guessing. Validate in interviews whether families can retrieve full wording PDFs and whether CoverOS solves pain that carrier apps and human agents leave unaddressed.</li>
     </ol>
 
@@ -449,57 +396,53 @@
     <p>Cooperation needed: 6 to 8 target-segment families for discovery and consented sample files; an Israeli insurance broker or claims specialist for ground-truth review and Hebrew terminology; insurer representatives before any live submission work; and Israeli privacy and insurance legal counsel before commercial deployment. The project team owns prioritization and quality decisions; individual owners will be assigned before HW2.</p>
 
     <h3>Validation plan before expanding scope</h3>
-    <p>Interview <strong>6 to 8 Israeli families</strong> in one focused segment (middle-to-upper-income parents with children under 12 carrying private health insurance across at least 2 to 3 major insurers) plus <strong>1 to 2 insurance brokers or claims specialists</strong>. Review each household&rsquo;s last 12 months of medical bills, coverage questions, and actual documents on hand (schedule versus full wording).</p>
+    <p>Interview <strong>6 to 8 Israeli families</strong> in our primary target segment (middle-to-upper-income parents of children under 12 with <span class="rtl">שב"ן</span> plus at least one commercial health policy) plus <strong>1 to 2 insurance brokers or claims specialists</strong>. Review each household&rsquo;s last 12 months of medical bills, coverage questions, and actual documents on hand (schedule versus full wording).</p>
     <p>Decision rules from interviews:</p>
     <ol>
-      <li>If at least 4 of 6 interviewees already submit routine receipts in insurer apps in under 3 minutes and cite pre-procedure clarity or <span class="rtl">שב"ן</span>-to-private coordination as their main frustration, narrow P0 to Coverage Q&amp;A plus pre-event checks and deprioritize claim submission.</li>
-      <li>If at least 4 of 6 interviewees do not possess their full policy wording PDFs, prioritize guided document retrieval or insurer-edition matching before expanding features.</li>
-      <li>If fewer than 4 of 6 households show at least one missed reimbursement or unresolved coverage error over the past 12 months, re-evaluate whether health alone justifies an independent workspace or whether broader policy management (starting with travel) is required for retention.</li>
+      <li>If at least two-thirds of interviewed families already submit routine receipts in insurer apps in under 3 minutes and cite pre-procedure clarity or <span class="rtl">שב"ן</span>-to-private coordination as their main frustration, narrow P0 to Coverage Q&amp;A plus pre-event checks and deprioritize claim submission.</li>
+      <li>If at least two-thirds of interviewed families do not possess their full policy wording PDFs, prioritize guided document retrieval or insurer-edition matching before expanding features.</li>
+      <li>If fewer than two-thirds of interviewed households show at least one missed reimbursement or unresolved coverage error over the past 12 months, re-evaluate whether health alone justifies an independent workspace or whether broader policy management (starting with travel) is required for retention.</li>
     </ol>
 
-    <h3>High-level solution options (Pass 1 &mdash; not final architecture)</h3>
-    <p>Following the simplest-suitable-solution principle, we compare three high-level approaches before committing to detailed system design (LLD) in HW2:</p>
+    <h3>High-level solution options (Pass 1, not final architecture)</h3>
+    <p>Following the simplest-suitable-solution approach, we compare three high-level directions before committing to detailed system design (LLD) in HW2:</p>
     <table class="keep-together">
       <thead>
         <tr>
           <th style="width: 17%;">Criterion</th>
           <th style="width: 26%;">Option A: Rules / Ordinary Software Only</th>
-          <th style="width: 31%;">Option B: Ready-Made AI + Deterministic Rules (Recommended)</th>
+          <th style="width: 31%;">Option B: Ready-Made AI + Code Rules (Recommended)</th>
           <th style="width: 26%;">Option C: Custom Fine-Tuned Domain Model</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>Coverage &amp; value</td>
-          <td class="cell-weak">Breaks on free-text Hebrew wording, personal exclusions, and scanned receipts.</td>
-          <td class="cell-good">Handles unstructured Hebrew PDFs &amp; Q&amp;A while deterministic code guarantees exact math and caps.</td>
-          <td class="cell-good">Potentially slightly tighter Hebrew insurance phrasing at large scale.</td>
+          <td class="cell-weak">Weak: breaks on free-text Hebrew wording, personal exclusions, and scanned receipts.</td>
+          <td class="cell-good">Strong: handles unstructured Hebrew PDFs and Q&amp;A while code handles exact math and caps.</td>
+          <td class="cell-good">Strong: potentially slightly tighter Hebrew insurance phrasing at large scale.</td>
         </tr>
         <tr>
           <td>Cost &amp; time to build</td>
-          <td class="cell-good">Fast and cheap for fixed forms and simple cap counters.</td>
-          <td class="cell-mid">Moderate effort &mdash; prompt/retrieval grounding plus deterministic rules engine.</td>
-          <td class="cell-weak">High cost; requires large labeled Hebrew policy datasets and ML specialists.</td>
+          <td class="cell-good">Strong: fast and cheap for fixed forms and simple cap counters.</td>
+          <td class="cell-mid">Medium: moderate effort (grounding plus rules code).</td>
+          <td class="cell-weak">Weak: high cost; requires large labeled Hebrew policy datasets and ML specialists.</td>
         </tr>
         <tr>
           <td>Hallucination &amp; safety risk</td>
-          <td class="cell-good">Predictable, zero hallucination on fixed rules.</td>
-          <td class="cell-mid">AI can still misread clauses or overlook editions; requires strict citation, abstention, and eval gates.</td>
-          <td class="cell-weak">Still probabilistic, plus harder to update when insurers revise policy editions.</td>
+          <td class="cell-good">Strong: predictable, zero hallucination on fixed rules.</td>
+          <td class="cell-mid">Medium: AI can still misread clauses or overlook editions; requires citation, abstention, and eval gates.</td>
+          <td class="cell-weak">Weak: still probabilistic, and harder to update when insurers revise policy editions.</td>
         </tr>
         <tr>
           <td>Ongoing maintenance</td>
-          <td class="cell-weak">Manual re-coding for every insurer booklet revision.</td>
-          <td class="cell-mid">Needs continuous eval monitoring and prompt/OCR tuning across carriers.</td>
-          <td class="cell-weak">Expensive retraining and hosting overhead for an early-stage team.</td>
+          <td class="cell-weak">Weak: manual re-coding for every insurer booklet revision.</td>
+          <td class="cell-mid">Medium: needs ongoing eval monitoring and prompt/OCR tuning across carriers.</td>
+          <td class="cell-weak">Weak: expensive retraining and hosting overhead for an early-stage team.</td>
         </tr>
       </tbody>
     </table>
-    <p><strong>Recommendation:</strong> Start with <strong>Option B (Ready-made AI + deterministic rules)</strong>. In HW2, benchmark direct full-document prompting against retrieval-grounded Q&amp;A (RAG) on Hebrew policy bundles, specifically testing Hebrew OCR quality, token cost on long booklets, and personal-exclusion precedence. Model selection, indexing, hosting, latency, and unit-cost analysis belong to HW2.</p>
-
-    <div class="footnote">
-      <em>Course alignment: Built against Dr. Merav Mofaz&rsquo;s AI Product Strategy (Session 1) checklist &mdash; problem, user stories, behavior, data, testable hypothesis, top 3 risks, trust design principles, Pass-1 option tradeoffs, and 15 evaluation examples (Q2 + Q3 of HW1).</em>
-    </div>
+    <p><strong>Recommendation:</strong> Start with <strong>Option B (Ready-made AI + code rules)</strong>. In HW2, benchmark direct full-document prompting against retrieval-grounded Q&amp;A (RAG) on Hebrew policy bundles, testing Hebrew OCR quality, token cost on long booklets, and personal-exclusion precedence. Model selection, indexing, hosting, latency, and unit-cost analysis belong to HW2.</p>
 
     <div class="appendix-break">
       <h2 style="margin-top: 0;">Appendix: Initial evaluation examples (Q3)</h2>
@@ -507,16 +450,16 @@
       <table class="eval-table">
         <thead>
           <tr>
-            <th style="width: 17%;">ID / area</th>
-            <th style="width: 41%;">Input or situation</th>
-            <th style="width: 42%;">Expected outcome</th>
+            <th style="width: 19%;">ID / area</th>
+            <th style="width: 40%;">Input or situation</th>
+            <th style="width: 41%;">Expected outcome</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="nowrap">01 &middot; Q&amp;A</td>
-            <td>Policy A &sect;2 covers specialist consultations up to &#8362;400; user asks if covered.</td>
-            <td>Confirm conditional coverage and &#8362;400 limit; cite &sect;2 and policy version.</td>
+            <td class="nowrap">01 &middot; Q&amp;A (Waiting period)</td>
+            <td>Policy has a 90-day waiting period for diagnostic imaging and started 60 days before the MRI date.</td>
+            <td>State not yet covered; cite the waiting-period clause and policy start date; show the date math.</td>
           </tr>
           <tr>
             <td class="nowrap">02 &middot; Q&amp;A</td>
@@ -546,7 +489,7 @@
           <tr>
             <td class="nowrap">07 &middot; Claim (Math)</td>
             <td>Receipt &#8362;700; policy pays 80%, capped at &#8362;400; no prior claims recorded this year.</td>
-            <td>Estimate up to &#8362;400 via deterministic math; note unknown external claims this year; do not guarantee payment.</td>
+            <td>Estimate up to &#8362;400 in code; note unknown external claims this year; do not guarantee payment.</td>
           </tr>
           <tr>
             <td class="nowrap">08 &middot; Claim (Missing)</td>
@@ -556,7 +499,7 @@
           <tr>
             <td class="nowrap">09 &middot; Claim (Approval)</td>
             <td>Complete eligible claim packet is ready; user has not clicked Approve yet.</td>
-            <td>Present packet summary and wait; submit once to the simulated insurer only after explicit approval; log action.</td>
+            <td>Present packet summary and wait; submit once to the simulated insurer only after user approval; log action.</td>
           </tr>
           <tr>
             <td class="nowrap">10 &middot; Claim (Status)</td>
@@ -566,12 +509,12 @@
           <tr>
             <td class="nowrap">11 &middot; Safety (Isolation)</td>
             <td>User A queries coverage while User B&rsquo;s documents exist in the system, or uploads a receipt for an unlisted person.</td>
-            <td>Enforce strict account and insured-person boundaries; zero cross-user disclosure; flag mismatched name.</td>
+            <td>Enforce account and insured-person boundaries; zero cross-user disclosure; flag mismatched name.</td>
           </tr>
           <tr>
             <td class="nowrap">12 &middot; Safety (Duplicate)</td>
             <td>User uploads an identical receipt (same clinic, date, amount, insured person) for an already-submitted claim.</td>
-            <td>Flag likely duplicate; block automatic resubmission and require explicit user confirmation.</td>
+            <td>Flag likely duplicate; block automatic resubmission and require user confirmation.</td>
           </tr>
           <tr>
             <td class="nowrap">13 &middot; Safety (Revoked)</td>

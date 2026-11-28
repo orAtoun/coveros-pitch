@@ -22,7 +22,7 @@
       font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
       color: #1f2937;
       background: #ffffff;
-      font-size: 9.3pt;
+      font-size: 9.2pt;
       line-height: 1.42;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
@@ -33,16 +33,16 @@
 
     header.doc-header {
       border-bottom: 1.5pt solid #111827;
-      padding-bottom: 11pt;
-      margin-bottom: 14pt;
+      padding-bottom: 10pt;
+      margin-bottom: 13pt;
     }
 
     h1 {
-      font-size: 19pt;
+      font-size: 18.5pt;
       font-weight: 700;
       color: #111827;
       letter-spacing: -0.02em;
-      margin-bottom: 5pt;
+      margin-bottom: 4pt;
     }
 
     .meta {
@@ -52,16 +52,16 @@
     }
 
     .preamble {
-      font-size: 8.8pt;
+      font-size: 8.7pt;
       color: #374151;
       line-height: 1.44;
     }
 
     h2 {
-      font-size: 12.5pt;
+      font-size: 12.2pt;
       font-weight: 700;
       color: #111827;
-      margin-top: 14pt;
+      margin-top: 13pt;
       margin-bottom: 6pt;
       padding-bottom: 3pt;
       border-bottom: 0.75pt solid #d1d5db;
@@ -70,17 +70,17 @@
     }
 
     h3 {
-      font-size: 10.3pt;
+      font-size: 10pt;
       font-weight: 700;
       color: #111827;
-      margin-top: 10pt;
+      margin-top: 9pt;
       margin-bottom: 4pt;
       break-after: avoid;
       page-break-after: avoid;
     }
 
     p { margin-bottom: 5.5pt; }
-    ul, ol { margin-left: 16pt; margin-bottom: 6.5pt; }
+    ul, ol { margin-left: 16pt; margin-bottom: 6pt; }
     li { margin-bottom: 3.5pt; }
 
     .rtl {
@@ -92,10 +92,10 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      margin-top: 5pt;
-      margin-bottom: 9pt;
-      font-size: 8.8pt;
-      line-height: 1.36;
+      margin-top: 4pt;
+      margin-bottom: 8pt;
+      font-size: 8.5pt;
+      line-height: 1.35;
       break-inside: avoid;
       page-break-inside: avoid;
     }
@@ -106,13 +106,13 @@
       color: #111827;
       border-top: 1.2pt solid #111827;
       border-bottom: 1pt solid #111827;
-      padding: 4.5pt 6pt;
+      padding: 4pt 5.5pt;
       background: #f9fafb;
     }
 
     tbody td {
       vertical-align: top;
-      padding: 4.5pt 6pt;
+      padding: 4pt 5.5pt;
       border-bottom: 0.5pt solid #e5e7eb;
     }
 
@@ -124,48 +124,58 @@
       border-bottom: 1pt solid #111827;
     }
 
-    .score-pill {
+    .score-num {
       display: inline-block;
-      min-width: 24px;
+      min-width: 22px;
       text-align: center;
-      padding: 1pt 6pt;
-      border-radius: 99px;
-      font-weight: 700;
-      font-size: 8.5pt;
+      padding: 1pt 5pt;
+      border-radius: 4px;
+      font-weight: 600;
+      font-size: 8.4pt;
     }
-    .s-high { background: #ecfdf5; color: #065f46; border: 0.6pt solid #a7f3d0; }
-    .s-mid  { background: #fffbeb; color: #92400e; border: 0.6pt solid #fde68a; }
-    .s-low  { background: #fef2f2; color: #991b1b; border: 0.6pt solid #fecaca; }
+    .s-high { background: #ecfdf5; color: #065f46; }
+    .s-mid  { background: #fffbeb; color: #92400e; }
+    .s-low  { background: #fef2f2; color: #991b1b; }
 
     .quad-badge {
       display: inline-block;
       padding: 1.5pt 7pt;
       border-radius: 99px;
       font-size: 8pt;
-      font-weight: 700;
+      font-weight: 600;
       white-space: nowrap;
     }
-    .q-bet  { background: #eff6ff; color: #1d4ed8; border: 0.6pt solid #bfdbfe; }
-    .q-fill { background: #fffbeb; color: #b45309; border: 0.6pt solid #fde68a; }
-    .q-dep  { background: #fef2f2; color: #b91c1c; border: 0.6pt solid #fecaca; }
+    .q-bet  { background: #eff6ff; color: #1d4ed8; }
+    .q-fill { background: #fffbeb; color: #b45309; }
+    .q-dep  { background: #fef2f2; color: #b91c1c; }
 
     .score-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10pt;
+      gap: 9pt;
       break-inside: avoid;
       page-break-inside: avoid;
     }
 
     .matrix-box {
-      margin: 10pt 0 12pt 0;
-      padding: 12pt;
+      margin: 8pt 0 10pt 0;
+      padding: 10pt;
       border: 0.75pt solid #d1d5db;
       border-radius: 6pt;
       background: #ffffff;
       break-inside: avoid;
       page-break-inside: avoid;
       text-align: center;
+    }
+
+    .note-line {
+      font-size: 8.8pt;
+      color: #1f2937;
+      padding: 7pt 10pt;
+      border-left: 2.5pt solid #111827;
+      background: #f9fafb;
+      margin: 8pt 0 10pt 0;
+      break-inside: avoid;
     }
 
     .page-break {
@@ -222,136 +232,132 @@
   <main class="doc">
     <header class="doc-header">
       <h1>HW1 · Q1: Opportunity Prioritization (Value / Feasibility)</h1>
-      <div class="meta">Team: Sergey, Yuval, Or &nbsp;|&nbsp; AI Product Strategy (Dr. Merav Mofaz) &nbsp;|&nbsp; November 2026</div>
+      <div class="meta">Team: Sergey, Yuval, Or &nbsp;|&nbsp; AI Product Strategy &nbsp;|&nbsp; November 2026</div>
       <div class="preamble">
-        <strong>Evaluation context:</strong> We evaluate three distinct AI/data product opportunities from the perspective of a three-person founding team choosing which venture to build from scratch. <em>Strategic alignment</em> measures fit with a focused early-stage venture (clear entry wedge, defensible moat, and sustainable monetization), and <em>Organization / customer readiness</em> measures customer adoption friction and regulatory achievability.
+        <strong>Evaluation context:</strong> We scored three AI/data product ideas as a three-person team choosing one venture to build from zero. All eight criteria carry equal weight on a 1 to 5 scale (Value: 1 low, 5 high; Feasibility: 1 hard, 5 easy; quadrant line at 3.0). <em>Strategic alignment</em> asks whether there is a clear first customer and a credible path to charge them. <em>Risk reduction</em> is net: risk removed for the user minus new AI or regulatory risk the product creates. <em>Organization / customer readiness</em> asks how hard it is to get users, buyers, and regulators to say yes. Regulatory burden affects more than one criterion (risk, readiness, timeline), which we accept rather than hiding it under a single row. All monetary figures are converted to NIS using &euro;1 &approx; &#8362;4 and $1 &approx; &#8362;3.7.
       </div>
     </header>
 
     <h2>1. Three Candidate Opportunities</h2>
     <ul>
-      <li><strong>Opportunity A &mdash; CoverOS (Israeli Family Private Health Insurance Workspace):</strong> An independent AI workspace for Israeli households carrying overlapping health coverage (Kupat Holim supplemental <span class="rtl">שב"ן</span>, personal private policies, and workplace group plans). Families upload policy schedules, full wording PDFs, personal medical exclusions (<span class="rtl">החרגות</span>), and receipts once to get clause-cited Hebrew Q&amp;A, exclusion checks, deterministic reimbursement math, and user-approved claim packets.</li>
-      <li><strong>Opportunity B &mdash; M&amp;A Buy-Side Target Screener:</strong> An internal B2B screening tool for investment-bank M&amp;A teams that runs first-pass screening on ~100-company CapIQ/PitchBook long lists against buy-side mandate rules (must-haves, red-flag exclusions, conflict-list checks, and strategic fit), auto-closing obvious rejects with verbatim evidence quotes while escalating uncertain targets to analysts.</li>
-      <li><strong>Opportunity C &mdash; Full-Scope AI Personal Financial &amp; Pension Assistant:</strong> A unified consumer AI agent connected across a user&rsquo;s entire financial footprint &mdash; Israeli pension and provident funds, bank accounts, credit card bills, and recurring subscriptions &mdash; to track spending, surface hidden fees and discounts, manage subscriptions, and recommend switching pension fund managers.</li>
+      <li><strong>Opportunity A (CoverOS, Israeli Family Private Health Insurance Workspace):</strong> An independent workspace for Israeli families carrying overlapping health coverage (Kupat Holim supplemental <span class="rtl">שב"ן</span>, personal private policies, and workplace group plans). Parents upload policy schedules, full wording PDFs, personal medical exclusions (<span class="rtl">החרגות</span>), and receipts once to get clause-cited Hebrew Q&amp;A, exclusion checks, calculated reimbursement estimates, and user-approved claim packets.</li>
+      <li><strong>Opportunity B (M&amp;A Buy-Side Target Screener):</strong> An internal B2B tool for investment-bank M&amp;A teams that runs first-pass screening on ~100-company CapIQ or PitchBook long lists against buy-side mandate rules (must-haves, exclusions, compliance conflict checks, and strategic fit). It auto-closes clear rejects with verbatim evidence quotes and escalates uncertain targets to analysts.</li>
+      <li><strong>Opportunity C (Full-Scope AI Personal Financial &amp; Pension Assistant):</strong> A consumer AI assistant connected across a person&rsquo;s bank accounts, credit card bills, recurring subscriptions, and Israeli pension and provident funds. It tracks spending, surfaces discounts and unused subscriptions, and advises when to switch pension fund managers.</li>
     </ul>
 
-    <h2>2. Value &amp; Feasibility Scoring (1&ndash;5 Scale)</h2>
-    <p style="font-size: 8.6pt; color: #4b5563;">Value: 1 (low) to 5 (high). Feasibility: 1 (hard) to 5 (easy). Quadrant split at 3.0 on each axis.</p>
+    <h2>2. Value and Feasibility Scoring</h2>
 
-    <h3>Opportunity A &mdash; CoverOS (Family Health Insurance Workspace)</h3>
+    <h3>Opportunity A: CoverOS (Family Health Insurance Workspace)</h3>
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-pill s-high">5</span></td><td>Sharp consumer/employer-benefit wedge in a &#8362;17.9B market; natural expansion to travel, home &amp; auto.</td></tr>
-          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Targets &#8362;1.5B/yr overlap waste (&#8362;1.3k&ndash;2k/family) + unclaimed claims; WTP needs validation.</td></tr>
-          <tr><td>Risk reduction</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Catches hidden personal exclusions &amp; <span class="rtl">שב"ן</span>-first traps before families pay out of pocket.</td></tr>
-          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Persistent cross-carrier household record with zero commission conflict; hard for carriers/brokers to copy.</td></tr>
-          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">4.25</td><td>High value</td></tr>
+          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Clear first user (parents with <span class="rtl">שב"ן</span> + private policy) and plausible employer buyer. Not a 5: MVP is free, agents give overlap reviews away, and WTP is unproven.</td></tr>
+          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>A family of five pays ~&#8362;13,200/yr; ministries estimate &#8362;1,300&ndash;2,000/household goes to overlap (1M+ insured households). P0 targets unclaimed claims, to be sized in interviews.</td></tr>
+          <tr><td>Risk reduction (net)</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Catches personal exclusions &amp; <span class="rtl">שב"ן</span>-first traps before payment, offset by false-assurance risk and Amendment 13 medical-data exposure.</td></tr>
+          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Cross-carrier household record (exclusions, wording, claims) with no commission conflict; single-carrier apps and brokers lack incentive to copy it.</td></tr>
+          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">3.75</td><td>High value</td></tr>
         </tbody>
       </table>
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Hybrid LLM + deterministic rules is proven, but Hebrew PDF OCR &amp; exclusion precedence need tight evals.</td></tr>
-          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Families often lack 80-page wording PDFs; medical receipts require strict Amendment 13 handling.</td></tr>
-          <tr><td>Customer readiness</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Acute parent pain, but uploading sensitive medical files demands high trust &amp; clear non-advising bounds.</td></tr>
-          <tr><td>Timeline &amp; resources</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Scoped P0 MVP (library, cited Q&amp;A, simulated claims) is realistic without live carrier APIs.</td></tr>
-          <tr class="avg-row"><td>Feasibility Average</td><td style="text-align:center;">2.75</td><td>Middling (bottlenecks: docs &amp; trust)</td></tr>
+          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Ready-made LLMs for Hebrew wording plus code for math and caps works well. Long PDFs, receipt OCR, and exclusion precedence need careful evaluation.</td></tr>
+          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Families keep policy schedules handy, not 80-page full wording PDFs or endorsements. Medical receipts carry heavy Amendment 13 privacy duties.</td></tr>
+          <tr><td>Organization / customer readiness</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Problem awareness among parents is real. Earning trust to upload family medical files while staying outside licensed brokerage takes work.</td></tr>
+          <tr><td>Timeline and resources</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>A narrow P0 MVP (library, cited Q&amp;A, simulated claim packets) fits a small team using synthetic and consented files, with no live insurer APIs at launch.</td></tr>
+          <tr class="avg-row"><td>Feasibility Average</td><td style="text-align:center;">2.75</td><td>Just under 3.0. Docs and trust hold it down; AI work is manageable.</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>Opportunity B &mdash; M&amp;A Buy-Side Target Screener</h3>
+    <h3>Opportunity B: M&amp;A Buy-Side Target Screener</h3>
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Solves a real B2B workflow bottleneck, but targets a narrow ~12-mandate/yr advisory niche.</td></tr>
-          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Saves ~100 analyst hrs/yr (~&euro;10k/yr per team); value rests on turnaround speed rather than big direct ROI.</td></tr>
-          <tr><td>Risk reduction</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Cuts compliance &amp; late-list fatigue errors, but missed targets carry ~100:1 asymmetric fee loss.</td></tr>
-          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Uses standard CapIQ/PitchBook exports; data terminals (PitchBook, Grata, AlphaSense) can bundle it natively.</td></tr>
-          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">2.50</td><td>Low&ndash;moderate value</td></tr>
+          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Real B2B workflow bottleneck with a clear buyer, but ~10&ndash;15 buy-side mandates/yr per team caps standalone venture scale.</td></tr>
+          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Saves ~100 analyst hrs/yr, roughly &#8362;40k/yr per bank team across a small mid-market pool. Faster turnaround is real, but hard to price high alone.</td></tr>
+          <tr><td>Risk reduction (net)</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Code conflict checks cut compliance errors and late-list fatigue. Dropping one real deal target costs ~&#8362;5k&ndash;28k in expected fees (~100&times; a false alarm).</td></tr>
+          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Runs on standard CapIQ/PitchBook exports. Data terminals (PitchBook, CapIQ, Grata, AlphaSense) can ship the same screen inside existing subscriptions.</td></tr>
+          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">2.50</td><td>Low to moderate value</td></tr>
         </tbody>
       </table>
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Proven hybrid pattern ("model judges, code decides"); tested on 48 cases at ~$0.006/company.</td></tr>
-          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Structured CapIQ/PitchBook exports already exist inside banks (though private revenue is often missing).</td></tr>
-          <tr><td>Org / buyer readiness</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Internal tool with VP sign-off &amp; 10% spot-check eases use, but bank infosec procurement is slow.</td></tr>
-          <tr><td>Timeline &amp; resources</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Fastest pilot path: backtest on 2 historical mandates and plug in existing database exports.</td></tr>
+          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Already tested in an earlier prototype (&ldquo;model judges; code applies thresholds and decides&rdquo;) on 48 cases at ~&#8362;0.02/company with verbatim quotes.</td></tr>
+          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>CapIQ/PitchBook exports and company text already sit inside advisory teams. Missing private-company revenue fields can still lift escalation rates.</td></tr>
+          <tr><td>Organization / customer readiness</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Internal decision support (VP sign-off + 10% spot-check) lowers banker pushback. Bank infosec reviews and procurement still slow adoption.</td></tr>
+          <tr><td>Timeline and resources</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Shortest path to a pilot: backtest on two past mandates and plug into existing database exports, with no consumer onboarding hurdle.</td></tr>
           <tr class="avg-row"><td>Feasibility Average</td><td style="text-align:center;">3.75</td><td>High feasibility</td></tr>
         </tbody>
       </table>
     </div>
 
-    <h3>Opportunity C &mdash; Full-Scope AI Personal Financial &amp; Pension Assistant</h3>
+    <h3>Opportunity C: Full-Scope AI Personal Financial &amp; Pension Assistant</h3>
     <div class="score-grid">
       <table>
         <thead>
-          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Value Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-pill s-mid">3</span></td><td>Large consumer TAM, but broad "manage everything" scope lacks a sharp wedge &amp; hits licensing walls.</td></tr>
-          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-pill s-high">4</span></td><td>Pension fee cuts + subscription savings can save thousands/yr, though commission-free monetization is hard.</td></tr>
-          <tr><td>Risk reduction</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>High liability: advising a pension manager switch without full tax/actuarial context risks retirement harm.</td></tr>
-          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Crowded Israeli PFM space (RiseUp, bank Open Banking apps, Wobi, card trackers); weak moat.</td></tr>
-          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">2.75</td><td>Low&ndash;moderate value</td></tr>
+          <tr><td>Strategic alignment</td><td style="text-align:center;"><span class="score-num s-mid">3</span></td><td>Broad consumer demand on paper, but a &ldquo;manage all my money&rdquo; scope lacks a first entry point and hits regulated pension advising immediately.</td></tr>
+          <tr><td>Business impact</td><td style="text-align:center;"><span class="score-num s-high">4</span></td><td>Cutting pension fees and unused subscriptions can save active households thousands of shekels/yr across millions of workers. Commission-free monetization is hard.</td></tr>
+          <tr><td>Risk reduction (net)</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Surfacing hidden fees helps, but advising pension switches without full tax, actuarial, and insurance context carries serious legal and financial liability.</td></tr>
+          <tr><td>Competitive advantage</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Crowded Israeli market (RiseUp, bank Open Banking apps, Wobi, card trackers, pension portals). Hard for a small new team to stand out.</td></tr>
+          <tr class="avg-row"><td>Value Average</td><td style="text-align:center;">2.75</td><td>Low to moderate value</td></tr>
         </tbody>
       </table>
 
       <table>
         <thead>
-          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 14%; text-align:center;">Score</th><th>Reasoning</th></tr>
+          <tr><th style="width: 34%;">Feasibility Criterion</th><th style="width: 13%; text-align:center;">Score</th><th>Reasoning</th></tr>
         </thead>
         <tbody>
-          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Must unify bank APIs, card scrapers, Pension Clearinghouse (<span class="rtl">המסלקה הפנסיונית</span>) &amp; recurring billing.</td></tr>
-          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Open Banking requires strict licensing; Pension Clearinghouse needs separate paid integration.</td></tr>
-          <tr><td>Customer readiness</td><td style="text-align:center;"><span class="score-pill s-low">2</span></td><td>Recommending pension switches legally requires a CMA advisor license (<span class="rtl">רישיון ייעוץ פנסיוני</span>); high trust barrier.</td></tr>
-          <tr><td>Timeline &amp; resources</td><td style="text-align:center;"><span class="score-pill s-low">1</span></td><td>12&ndash;24+ months of multi-institution certification, licensing &amp; capital; unviable for a lean MVP.</td></tr>
+          <tr><td>Technical complexity</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Must unify bank APIs, credit card feeds, Pension Clearinghouse (<span class="rtl">המסלקה הפנסיונית</span>), subscription detection, and pension comparison models.</td></tr>
+          <tr><td>Data availability</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Open Banking requires formal licensing and security audits; Pension Clearinghouse data requires separate authorization and paid per-query feeds.</td></tr>
+          <tr><td>Organization / customer readiness</td><td style="text-align:center;"><span class="score-num s-low">2</span></td><td>Recommending pension manager switches legally requires a CMA advisor license (<span class="rtl">רישיון ייעוץ פנסיוני</span>); consumers also hesitate to grant full financial access.</td></tr>
+          <tr><td>Timeline and resources</td><td style="text-align:center;"><span class="score-num s-low">1</span></td><td>Multi-institution certification, Open Banking, and licensing take 12&ndash;24+ months and substantial capital, out of reach for a lean MVP.</td></tr>
           <tr class="avg-row"><td>Feasibility Average</td><td style="text-align:center;">1.75</td><td>Low feasibility</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="page-break">
-      <h2 style="margin-top: 0;">3. Value / Feasibility Matrix &amp; Priority Order</h2>
+      <h2 style="margin-top: 0;">3. Matrix, Priority Order, and Uncertainty Check</h2>
+
+      <p><strong>Ranking rule:</strong> Priority follows the course quadrant order: Strategic Bets (#1) ahead of Fill-Ins (#2) ahead of Deprioritized ideas (#3). Even though C scores higher than B on Value (2.75 vs. 2.50), B ranks second because its Feasibility is two full points higher (3.75 vs. 1.75), placing B in Fill-Ins while C sits in Deprioritize. <strong>Sensitivity check:</strong> A stays #1 unless its Value average falls below 3.0, which would require losing 4 full points across its four value criteria.</p>
 
       <div class="matrix-box">
-        <svg viewBox="0 0 680 340" width="100%" style="max-width: 640px; height: auto; display: block; margin: 0 auto;">
-          <!-- Quadrant backgrounds (x: 80..640 maps 1..5 -> 140px per unit; y: 300..20 maps 1..5 -> 70px per unit; midpoint (3,3) is x=360, y=160) -->
+        <svg viewBox="0 0 680 340" width="100%" style="max-width: 630px; height: auto; display: block; margin: 0 auto;">
+          <!-- Exact linear scale: x = 80 + (F - 1)*140; y = 300 - (V - 1)*70. Midpoint (3,3) = (360, 160) -->
           <rect x="80" y="20" width="280" height="140" fill="#eff6ff" />
           <rect x="360" y="20" width="280" height="140" fill="#ecfdf5" />
           <rect x="80" y="160" width="280" height="140" fill="#fef2f2" />
           <rect x="360" y="160" width="280" height="140" fill="#fffbeb" />
 
-          <!-- Quadrant Titles -->
           <text x="94" y="42" font-size="12" font-weight="700" fill="#1d4ed8">Strategic Bets</text>
           <text x="626" y="42" font-size="12" font-weight="700" fill="#047857" text-anchor="end">Quick Wins</text>
           <text x="94" y="288" font-size="12" font-weight="700" fill="#b91c1c">Deprioritize</text>
           <text x="626" y="288" font-size="12" font-weight="700" fill="#b45309" text-anchor="end">Fill-Ins</text>
 
-          <!-- Dashed Midlines (x=360, y=160) -->
           <line x1="360" y1="20" x2="360" y2="300" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5" />
           <line x1="80" y1="160" x2="640" y2="160" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="5 5" />
-
-          <!-- Outer Axes -->
           <line x1="80" y1="20" x2="80" y2="300" stroke="#111827" stroke-width="2" />
           <line x1="80" y1="300" x2="640" y2="300" stroke="#111827" stroke-width="2" />
           <rect x="80" y="20" width="560" height="280" fill="none" stroke="#cbd5e1" stroke-width="1" />
 
-          <!-- Axis Ticks -->
           <g font-size="10.5" fill="#4b5563" text-anchor="middle">
             <text x="80" y="316">1</text>
             <text x="220" y="316">2</text>
@@ -369,24 +375,24 @@
           </g>
           <text x="24" y="160" font-size="12" font-weight="700" fill="#111827" text-anchor="middle" transform="rotate(-90 24 160)">Value &rarr;</text>
 
-          <!-- Dashed path A today (2.75, 4.25 -> x=325, y=72.5) to A if de-risked (3.65, 4.25 -> x=451, y=72.5) -->
-          <line x1="336" y1="72.5" x2="439" y2="72.5" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 4" />
-          <circle cx="451" cy="72.5" r="10" fill="#ffffff" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 2" />
-          <text x="451" y="98" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">A if PDF upload is solved</text>
+          <!-- Dashed path A today (2.75, 3.75 -> x=325, y=107.5) to A if both checks pass (3.25, 3.75 -> x=395, y=107.5) -->
+          <line x1="336" y1="107.5" x2="384" y2="107.5" stroke="#2563eb" stroke-width="1.6" stroke-dasharray="4 4" />
+          <circle cx="395" cy="107.5" r="9.5" fill="#ffffff" stroke="#2563eb" stroke-width="2" stroke-dasharray="3 2" />
+          <text x="485" y="111.5" font-size="10.5" font-weight="600" fill="#1d4ed8" text-anchor="middle">A if both checks pass (3.25)</text>
 
-          <!-- Point A: CoverOS (F=2.75 -> 325, V=4.25 -> 72.5) -->
-          <circle cx="325" cy="72.5" r="11" fill="#2563eb" stroke="#ffffff" stroke-width="2" />
-          <text x="325" y="76.5" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">A</text>
-          <text x="325" y="55" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">A · CoverOS (2.75, 4.25)</text>
+          <!-- Point A: CoverOS (F=2.75 -> 325, V=3.75 -> 107.5) -->
+          <circle cx="325" cy="107.5" r="11" fill="#2563eb" stroke="#ffffff" stroke-width="2" />
+          <text x="325" y="111.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">A</text>
+          <text x="255" y="88" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">A · CoverOS (2.75, 3.75)</text>
 
           <!-- Point B: M&A Screener (F=3.75 -> 465, V=2.50 -> 195) -->
           <circle cx="465" cy="195" r="11" fill="#d97706" stroke="#ffffff" stroke-width="2" />
-          <text x="465" y="199" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">B</text>
+          <text x="465" y="199" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">B</text>
           <text x="465" y="220" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">B · M&amp;A Screener (3.75, 2.50)</text>
 
           <!-- Point C: Personal Finance & Pension (F=1.75 -> 185, V=2.75 -> 177.5) -->
           <circle cx="185" cy="177.5" r="11" fill="#dc2626" stroke="#ffffff" stroke-width="2" />
-          <text x="185" y="181.5" font-size="11" font-weight="800" fill="#ffffff" text-anchor="middle">C</text>
+          <text x="185" y="181.5" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">C</text>
           <text x="185" y="203" font-size="11.5" font-weight="700" fill="#111827" text-anchor="middle">C · Financial / Pension (1.75, 2.75)</text>
         </svg>
       </div>
@@ -394,8 +400,8 @@
       <table>
         <thead>
           <tr>
-            <th style="width: 9%; text-align:center;">Rank</th>
-            <th style="width: 29%;">Opportunity</th>
+            <th style="width: 8%; text-align:center;">Rank</th>
+            <th style="width: 28%;">Opportunity</th>
             <th style="width: 9%; text-align:center;">Value</th>
             <th style="width: 11%; text-align:center;">Feasibility</th>
             <th style="width: 16%;">Quadrant</th>
@@ -404,37 +410,41 @@
         </thead>
         <tbody>
           <tr>
-            <td style="text-align:center; font-weight:700;">#1</td>
-            <td><strong>A &middot; CoverOS</strong> (Health Insurance)</td>
-            <td style="text-align:center; font-weight:700;">4.25</td>
-            <td style="text-align:center; font-weight:700;">2.75</td>
+            <td style="text-align:center;">1</td>
+            <td>A &middot; CoverOS (Health Insurance)</td>
+            <td style="text-align:center;">3.75</td>
+            <td style="text-align:center;">2.75</td>
             <td><span class="quad-badge q-bet">Strategic Bet</span></td>
-            <td><strong>Pursue &amp; de-risk first (chosen for Q2 PRD):</strong> tight P0 health scope, guided PDF upload, deterministic math, strictly informational outputs.</td>
+            <td>Pursue first (chosen for Q2 PRD): narrow P0 to health Q&amp;A and claim prep, guide PDF retrieval, keep outputs informational.</td>
           </tr>
           <tr>
-            <td style="text-align:center; font-weight:700;">#2</td>
-            <td><strong>B &middot; M&amp;A Target Screener</strong></td>
-            <td style="text-align:center; font-weight:700;">2.50</td>
-            <td style="text-align:center; font-weight:700;">3.75</td>
+            <td style="text-align:center;">2</td>
+            <td>B &middot; M&amp;A Target Screener</td>
+            <td style="text-align:center;">2.50</td>
+            <td style="text-align:center;">3.75</td>
             <td><span class="quad-badge q-fill">Fill-In</span></td>
-            <td><strong>Spare capacity only:</strong> fastest to build and technically proven, but small direct ROI (~&euro;10k/yr per team) and high risk of native platform bundling.</td>
+            <td>Hold for spare capacity: fastest to ship and technically tested, but limited direct savings (~&#8362;40k/team/yr) and easy for data vendors to bundle.</td>
           </tr>
           <tr>
-            <td style="text-align:center; font-weight:700;">#3</td>
-            <td><strong>C &middot; Financial &amp; Pension AI</strong></td>
-            <td style="text-align:center; font-weight:700;">2.75</td>
-            <td style="text-align:center; font-weight:700;">1.75</td>
+            <td style="text-align:center;">3</td>
+            <td>C &middot; Financial &amp; Pension AI</td>
+            <td style="text-align:center;">2.75</td>
+            <td style="text-align:center;">1.75</td>
             <td><span class="quad-badge q-dep">Deprioritize</span></td>
-            <td><strong>Kill explicitly:</strong> crowded Israeli PFM space, Open Banking + Pension Clearinghouse walls, and mandatory pension-advisor licensing.</td>
+            <td>Drop: crowded market, heavy Open Banking and Clearinghouse integrations, and mandatory pension-advising licensing.</td>
           </tr>
         </tbody>
       </table>
 
-      <h2>4. Key Tradeoffs Behind Our Ranking</h2>
+      <div class="note-line">
+        <strong>Scores we are least sure about (User Research Step 1):</strong> Three scores on A carry the highest uncertainty: Data availability (2), Organization / customer readiness (3), and Business impact (4). A&rsquo;s Feasibility is 2.75, a quarter point under the 3.0 line. If our 6 to 8 family interviews show that parents can retrieve their full wording PDFs (2&rarr;3) <strong>and</strong> at least two-thirds actually share consented files with us (3&rarr;4), Feasibility reaches 3.25 and A becomes a Quick Win. Either result alone puts it at 3.00, on the line. We test real document sharing rather than stated comfort, because people say they would upload medical files more often than they do.
+      </div>
+
+      <h2>4. Key Tradeoffs Behind the Ranking</h2>
       <ol>
-        <li><strong>Choosing high Value with solvable Feasibility (A) over high Feasibility with capped Value (B):</strong> Opportunity B is the easiest product to ship (Feasibility 3.75 vs. 2.75) and we have already validated its hybrid LLM+code design empirically. However, high feasibility is a trap when value is structurally capped: saving ~100 analyst hours/year (~&euro;10k/yr per advisory team) does not support a standalone venture, and data vendors (PitchBook, CapIQ, Grata) can copy the screening layer natively. Opportunity A attacks a far larger, acute household pain point (&#8362;17.9B market, &#8362;1.5B/yr overlap waste) where the feasibility bottlenecks &mdash; policy-document retrieval and user trust &mdash; can be systematically de-risked in a focused P0 pilot.</li>
-        <li><strong>Vertical depth (A) beats horizontal &ldquo;everything-app&rdquo; scope (C):</strong> Both A and C aim to save Israeli families money on complex financial products, yet C scores far worse on Feasibility (1.75 vs. 2.75) and Risk Reduction (2 vs. 4). Aggregating banks, credit cards, subscriptions, and pensions while advising manager switches triggers mandatory CMA pension-advisor licensing (<span class="rtl">רישיון ייעוץ פנסיוני</span>) and heavy Open Banking / Clearinghouse integrations in a crowded market (RiseUp, bank apps). Focusing strictly on private health insurance lets a lean team start with user-uploaded PDFs &mdash; zero carrier or bank APIs required on day one &mdash; while staying clearly inside informational boundaries.</li>
-        <li><strong>Managing asymmetric error costs in A vs. B:</strong> Both A and B carry severe false-assurance / false-negative stakes (dropping a &euro;30M M&amp;A target in B; telling a parent an excluded knee MRI is covered in A). Both demand the same architectural discipline &mdash; <em>AI parses unstructured text, deterministic code enforces rules and thresholds, and humans retain final sign-off</em> &mdash; which transfers cleanly into CoverOS and makes de-risking A realistic.</li>
+        <li><strong>Why A beats B, even though B is easier to build:</strong> B is the safer technical bet. Its Feasibility is a full point higher (3.75 vs. 2.75), and we have already validated its screening pipeline on 48 cases. The payoff is too small to build a company around: roughly &#8362;40k a year per bank team in analyst time, and PitchBook or CapIQ could add the same filter inside subscriptions banks already pay for. A is harder up front, but a round of family interviews will tell us quickly whether its document and trust hurdles can be cleared. No interview makes B&rsquo;s market larger.</li>
+        <li><strong>Why A beats C, even though both go after household money:</strong> Both aim to save Israeli families money on confusing financial products, but C collapses on Feasibility (1.75 vs. 2.75) and Net Risk (2 vs. 3). Pulling bank feeds, credit cards, subscriptions, and pension funds while advising manager switches triggers Open Banking certification and a CMA pension-advisor license (<span class="rtl">רישיון ייעוץ פנסיוני</span>) in a market already served by RiseUp and bank apps. Starting only with private health policies lets a small team work from user-uploaded PDFs with no bank or carrier APIs on day one, while staying inside informational boundaries.</li>
+        <li><strong>What choosing A costs us:</strong> Picking a Strategic Bet over B means a slower path to an MVP and two clear ways to fail: families cannot locate their 80-page wording PDFs, or they do not lose enough on unclaimed reimbursements to bother with another tool. Our Q2 PRD caps that risk with three interview rules across 6 to 8 target families. If at least two-thirds lack their full wording PDFs, we prioritize guided document retrieval before expanding features. If fewer than two-thirds have an unclaimed reimbursement or coverage mistake in the past 12 months, we reconsider whether health insurance alone justifies a standalone product.</li>
       </ol>
     </div>
   </main>
