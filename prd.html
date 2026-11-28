@@ -339,7 +339,8 @@
     <p><strong>Solution hypothesis:</strong> Using a household&rsquo;s uploaded policy schedules, full policy wording PDFs, personal medical exclusions, and receipts, we can uncover at least one eligible unclaimed reimbursement or avoidable coverage mistake for at least two-thirds of interviewed target households, and cut pre-event coverage lookup and claim-preparation time by at least 50% against a manual baseline.</p>
     <p><strong>Problem validation check:</strong> Walking through the past 12 months of medical receipts and policies with 6 to 8 families in our target segment must confirm real missed reimbursements or pre-event uncertainty. If interviewees report that submitting routine receipts in carrier apps already takes under 3 minutes, saving 90 seconds is not a sufficient product; P0 will pivot to pre-event coverage certainty and missed-claim discovery (see Section 6).</p>
 
-    <h3>Prototype evaluation targets (on a domain-reviewed held-out set of 40 Q&amp;A items and 25 claim packets)</h3>
+    <h3>Prototype evaluation targets (to be built on a domain-reviewed held-out set of 40 Q&amp;A items and 25 claim packets)</h3>
+    <p>The 15 cases in the Appendix are our initial Q3 evaluation set; the full 40-question and 25-claim-packet benchmark below will be assembled from consented documents and labeled with our domain reviewer before prototype testing.</p>
     <table class="keep-together">
       <thead>
         <tr>
@@ -363,6 +364,11 @@
           <td>Claim-packet accuracy (split)</td>
           <td>Extraction &ge; 24/25; policy match &ge; 24/25; math 25/25; missing-doc check &ge; 23/25</td>
           <td>Measured separately per step on held-out receipts and referrals so extraction errors are not masked by math accuracy.</td>
+        </tr>
+        <tr>
+          <td>Onboarding completion (adoption)</td>
+          <td>At least 70% of pilot households</td>
+          <td>Share of pilot families that upload a complete policy bundle (schedule plus full wording) and ask at least one coverage question within 14 days.</td>
         </tr>
         <tr>
           <td>Claim-prep time (secondary)</td>
@@ -431,7 +437,7 @@
         <tr>
           <td>Hallucination &amp; safety risk</td>
           <td class="cell-good">Strong: predictable, zero hallucination on fixed rules.</td>
-          <td class="cell-mid">Medium: AI can still misread clauses or overlook editions; requires citation, abstention, and eval gates.</td>
+          <td class="cell-mid">Medium: AI can misread clauses or editions; requires citations, abstention, and eval checks.</td>
           <td class="cell-weak">Weak: still probabilistic, and harder to update when insurers revise policy editions.</td>
         </tr>
         <tr>
